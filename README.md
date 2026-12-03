@@ -1,3 +1,3 @@
 # unique-demo
-this is my first git repository
-author-karthik varma
+This is my first git repository.
+Author-karthik varma
